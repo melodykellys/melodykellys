@@ -32,7 +32,7 @@ When I'm not writing code or configuring playbooks, you'll find me managing Linu
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=py,bash,js,ts,react" alt="Python, Bash, JavaScript, TypeScript, React" />
+      <img src="https://skillicons.dev/icons?i=py,bash,js,ts,react,php,laravel" alt="Python, Bash, JavaScript, TypeScript, React, Php, Laravel" />
     </td>
   </tr>
   <tr>
